@@ -1,4 +1,4 @@
-package com.joysistvi.s05.activity;
+package com.joysistvi.s07.activity;
 
 public class MultiplicationTablesNested_Activity {
 
