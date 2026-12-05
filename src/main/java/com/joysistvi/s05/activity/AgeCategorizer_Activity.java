@@ -4,8 +4,8 @@ public class AgeCategorizer_Activity {
 
     public static void main(String[] args) {
 
-        // Declare and initialize age
-        int age = 23;
+        int age = 80;
+        boolean hasSeniorId = false;
 
         System.out.println("=========================================");
         System.out.println("        AGE CATEGORIZER ACTIVITY         ");
@@ -18,8 +18,8 @@ public class AgeCategorizer_Activity {
             return;
         }
 
-        // Categorize age
         String category;
+        String discount = "";
 
         if (age <= 2) {
             category = "Baby";
@@ -38,11 +38,20 @@ public class AgeCategorizer_Activity {
         }
         else {
             category = "Senior";
+
+        if (hasSeniorId) {
+            discount = "20% Senior Discount";
+        } else {
+            discount = "No discount (Senior ID required)";
+            }
         }
 
-        // Display output
         System.out.println("Age      : " + age);
         System.out.println("Category : " + category);
+
+        if (category.equals("Senior")) {
+            System.out.println("Discount: " + discount);
+        }
         System.out.println("=========================================");
     }
 }
