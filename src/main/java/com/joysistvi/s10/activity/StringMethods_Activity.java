@@ -6,25 +6,12 @@ public class StringMethods_Activity {
 
     public static void main(String[] args) {
 
-        String text = "CodeGo Java Programming";
+        String text = "It's more fun in the Philippines";
 
-        System.out.println("contains(): " + text.contains("Java"));
+        String newText = text.replace("the Philippines", "Java");
 
-        System.out.println("endsWith(): " + text.endsWith("Programming"));
-
-        System.out.println("startsWith(): " + text.startsWith("CodeGo"));
-
-        System.out.println("indexOf(): " + text.indexOf("Java"));
-
-        String spacedText = "  CodeGo Java Programming  ";
-        System.out.println("trim(): " + spacedText.trim());
-
-        System.out.println("replace(): " + text.replace("Java", "C++"));
-
-        char[] characters = "CodeGo".toCharArray();
-        System.out.println("toCharArray(): " + Arrays.toString(characters));
-
-        System.out.println("valueOf(): " + String.valueOf(42));
+        System.out.println("Original: " + text);
+        System.out.println("Modified: " + newText);
 
     }
 }
