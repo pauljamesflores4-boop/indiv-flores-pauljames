@@ -1,6 +1,5 @@
 package com.joysistvi.s06.discussion;
 
-
 import java.util.Scanner;
 
 public class SwitchStatement {
@@ -8,7 +7,7 @@ public class SwitchStatement {
 
         //Scanner -> User Input
         Scanner scanner = new Scanner(System.in); // Instantiate an object of Scanner
-        System.out.println("Enter Day: ");
+        System.out.print("Enter Day: ");
         int day = scanner.nextInt();
 
         String result = "";
@@ -43,3 +42,6 @@ public class SwitchStatement {
         System.out.println("Day Name: " + result);
     }
 }
+
+// Pwede: byte, short, int, long, enum, String
+// Bawal: float, double, boolean expression

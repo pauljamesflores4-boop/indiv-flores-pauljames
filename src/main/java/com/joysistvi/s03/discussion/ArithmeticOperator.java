@@ -5,10 +5,10 @@ public class ArithmeticOperator {
         // + - * / %
         // concat
         int x = 20;
-        int y = 45;
+        int y = 40;
         int sum = x + y; // To store value
 
-        /*
+
         System.out.println("The sum of the 2 numbers is " + sum);
         //or
         System.out.println("The sum of the 2 number is " + (x + y));
@@ -18,7 +18,6 @@ public class ArithmeticOperator {
         System.out.println(x * y);
         System.out.println(y / x);
         System.out.println(y % x);
-*/
 
         //Print Formatted
         /*

@@ -2,57 +2,60 @@ package com.joysistvi.s05.discussion;
 
 public class IfStatement {
 
-
     public static void main(String[] args) {
 
-        // Program that identifies grades equivalent letter
-
-        int grade = 95;
+        // Program that identifies if the grade is
+        int grade = 105;
 
         String remark = "";
 
-        if (grade >= 90) { //90 - 100
-            remark = "A";
-        } else if (grade >= 80){ // 80 - 89
-            remark = "B";
-        } else if (grade >= 75) { // 70 - 79
-            remark = "C";
-        } else {
-            remark = "F"; // 74 below
+            // inner if
+            if (grade >= 90) {
+                remark = "A";
+            } else if (grade >= 80) {
+                remark = "B";
+            } else if (grade >= 75) {
+                remark = "C";
+            } else {
+                remark = "F";
+            }
+            System.out.println("Remark: " + remark);
+        }
+            // Identify if the number is positive or negative
+          /*  int x = -100;
+            //String result = (x > 0) ? "Positive" : "Negative";
+
+            //System.out.println(result + " Number");
+
+            String result = "";
+            if (x > 0) {
+                result = "Positive";
+            } else {
+                result = "Negative";
+            }
+            System.out.println(result);
+
+            // Find the maximum of two numbers
+
+            int num = 50, num2 = 24;
+            int x1 = 0;
+            if (num > num2) {
+                x1 = num;
+            } else {
+                x1 = num2;
+            }
+            System.out.println(x);
+
+           */
+
+
         }
 
-        System.out.println("Remark:" + remark);
 
+/*
+    Find the Maximum of two numbers
+    int num = 50, num2 = 24;
 
-
-
-        //boolean isWeekend = true;
-        //or boolean isWeekend = num > num2;
-
-
-        /*
-        int x = -100;
-        String result = (x > 0) ? "Positive" : "Negative";
-
-        System.out.println(result + " Number");
-
-        String result = "";
-        if (x < 0) {
-            result = "Negative";
-        } else {
-            result = "Positive";
-        }
-
-        System.out.println(result + " Number");
-
-         simple if
-        int num = 50, num2 = 51;
-        int x = 0;
-        if (num > num2) {
-            x = num;
-        } else {
-            x = num2;
-        }
-        System.out.println(x);   */
-    }
-}
+    int max = (num > num2) ? num : num2;
+    System.out.println(max);
+ */

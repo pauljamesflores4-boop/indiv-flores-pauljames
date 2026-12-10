@@ -1,16 +1,14 @@
 package com.joysistvi.s02.discussion;
 
 public class Variable {
+
     public static void main(String[] args) {
         // initialization
+        //dt var = val;
+        byte age;
+        age = 28; // 2027
+        age = 29; // 2028
 
-        byte age = 28;
-        age = 29;
-
-        System.out.println(age);
-        System.out.println(age);
-        System.out.println(age);
-        System.out.println(age);
         System.out.println(age);
 
         byte num = 5, num2 = 10, num3 = 15;
@@ -19,3 +17,7 @@ public class Variable {
         System.out.println(num3);
     }
 }
+/*
+    main method -> psvm + tab
+    print statement -> sout + tab
+ */
