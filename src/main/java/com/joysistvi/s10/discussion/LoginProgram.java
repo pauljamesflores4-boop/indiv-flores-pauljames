@@ -7,7 +7,7 @@ import java.util.Scanner;
 public class LoginProgram {
 
     public static void main(String[] args) {
-       /* Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
 
         String registeredEmail = "Pauljames75";
         String registeredPassword = "1234";
@@ -43,8 +43,9 @@ public class LoginProgram {
                 }
             }
         }
-        scanner.close();
-        */
+    }
+}
+/*
         Scanner scanner = new Scanner(System.in);
 
         String access;
@@ -69,5 +70,4 @@ public class LoginProgram {
         }
 
         System.out.println(access);
-    }
-}
+ */

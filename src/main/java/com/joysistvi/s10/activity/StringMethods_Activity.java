@@ -26,7 +26,6 @@ public class StringMethods_Activity {
         System.out.println("toCharArray(): " + Arrays.toString(characters));
 
         System.out.println("valueOf(): " + String.valueOf(42));
-
-
+        String word = new String("Java");
     }
 }

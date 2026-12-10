@@ -18,3 +18,4 @@ public class Laptop {
     void playGames() {}
     void editVideo() {}
 }
+

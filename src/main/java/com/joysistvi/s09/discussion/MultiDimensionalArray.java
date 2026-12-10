@@ -1,4 +1,4 @@
-package com.joysistvi.s09.dicussion;
+package com.joysistvi.s09.discussion;
 
 import java.util.Scanner;
 
@@ -50,9 +50,6 @@ public class MultiDimensionalArray {
 
 
 //        System.out.println("Traversing a multi-dimensional array using nested for loop");
-
-
-
 
     }
 }
