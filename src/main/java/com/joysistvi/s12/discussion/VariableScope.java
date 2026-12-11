@@ -10,6 +10,10 @@ public class VariableScope {
     static Scanner scanner = new Scanner(System.in);
 
     public static void main(String[] args) {
+        VariableScope obj2 = new VariableScope();
+        b(); // direct call
+
+
 
         float grade = 100.0f; // local variable
         // Instantiation Syntax
@@ -51,10 +55,21 @@ public class VariableScope {
 
     }
 
+    String fname;
+    void a() {} // instance method
+    static void b() {} // static method
+
+    void c(){
+        a(); // instance to instance direct call
+        System.out.println(fname);
+
+        // instance method vs. static method
+
     /*
         Compilation Error
         Runtime Exception
      */
 
+    }
 
 }
