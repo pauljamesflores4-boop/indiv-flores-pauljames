@@ -1,5 +1,8 @@
 package com.joysistvi.s12.discussion;
 
+import com.joysistvi.s12.discussion.Laptop;
+import java.util.Scanner;
+
 public class Main {
 
     public static void main(String[] args) {
