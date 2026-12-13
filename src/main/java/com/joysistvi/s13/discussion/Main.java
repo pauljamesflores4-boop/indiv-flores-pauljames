@@ -6,7 +6,7 @@ public class Main {
         System.out.println(ballpen.getBrand());
         Ballpen ballpen2 = new Ballpen("GelPen", "Black", 0.8);
         System.out.println(ballpen2);
-        /*
+
         ballpen.setBrand("Pilot");
         ballpen.setColor("Black");
         ballpen.setPointSize(0.5);
@@ -21,7 +21,7 @@ public class Main {
 
         //ballpen.getBrand()
 
-         */
+
 
     }
 }

@@ -16,6 +16,8 @@ public class Laptop {
     void watchMovie(){}
     void storeFiles() {}
     void playGames() {}
-    void editVideo() {}
+    void editVideo() {
+
+    }
 }
 

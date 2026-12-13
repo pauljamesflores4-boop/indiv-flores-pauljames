@@ -1,4 +1,4 @@
-package com.joysistvi.s12.discussion;
+package com.joysistvi.s12.activity;
 
 import java.util.Scanner;
 
