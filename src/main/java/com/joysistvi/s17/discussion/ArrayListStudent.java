@@ -12,5 +12,7 @@ public class ArrayListStudent {
         students.add(new Student(52603, "Cyrelle Jane", "BSIT", 2));
 
         students.forEach(System.out::println);
+
+
     }
 }
