@@ -1,4 +1,4 @@
-package com.joysistvi.recordingapp.main;
+package com.joysistvi.s20.discussion;
 
 import java.sql.*;
 
@@ -715,5 +715,4 @@ public class Main {
         }
     }
 }
-
 
