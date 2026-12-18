@@ -436,6 +436,35 @@ public class Main {
         }
     }
 
+    static void viewAllArchivedAlbums() {
+
+        String query = "SELECT * FROM albums WHERE is_archived = 1";
+
+        try (Connection conn = connect();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(query)) {
+
+            boolean found = false;
+
+            while (rs.next()) {
+                found = true;
+
+                System.out.println("ID: " + rs.getInt("id"));
+                System.out.println("Album Name: " + rs.getString("name"));
+                System.out.println("Year: " + rs.getInt("year"));
+                System.out.println("Artist ID: " + rs.getInt("artist_id"));
+                System.out.println("-------------------------");
+            }
+
+            if (!found) {
+                System.out.println("No archived albums found.");
+            }
+
+        } catch (SQLException e) {
+            System.out.println("Error viewing archived albums: " + e.getMessage());
+        }
+    }
+
     static void archiveAlbum(int id) {
 
         String query = "UPDATE albums SET is_archived = 1 WHERE id = ?";
@@ -658,6 +687,39 @@ public class Main {
                 System.out.println("Length: " + rs.getString("length"));
                 System.out.println("Album: " + rs.getString("album_name"));
                 System.out.println("----------------------------");
+            }
+
+            if (!found) {
+                System.out.println("No archived songs found.");
+            }
+
+        } catch (SQLException e) {
+            System.out.println("Error viewing archived songs: " + e.getMessage());
+        }
+    }
+
+    static void viewAllArchivedSongs() {
+
+        String query = "SELECT songs.*, albums.name AS album_name " +
+                "FROM songs " +
+                "JOIN albums ON songs.album_id = albums.id " +
+                "WHERE songs.is_archived = 1";
+
+        try (Connection conn = connect();
+             Statement stmt = conn.createStatement();
+             ResultSet rs = stmt.executeQuery(query)) {
+
+            boolean found = false;
+
+            while (rs.next()) {
+                found = true;
+
+                System.out.println("ID: " + rs.getInt("id"));
+                System.out.println("Title: " + rs.getString("title"));
+                System.out.println("Genre: " + rs.getString("genre"));
+                System.out.println("Length: " + rs.getString("length"));
+                System.out.println("Album: " + rs.getString("album_name"));
+                System.out.println("-------------------------");
             }
 
             if (!found) {
