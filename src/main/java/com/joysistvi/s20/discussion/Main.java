@@ -371,7 +371,7 @@ public class Main {
         }
     }
 
-    static void searchAlbums(String keyword) {
+    static void searchAlbum(String keyword) {
 
         String query = "SELECT albums.*, artists.name AS artist_name " +
                 "FROM albums " +
@@ -628,7 +628,7 @@ public class Main {
         }
     }
 
-    static void searchSongs(String keyword) {
+    static void searchSong(String keyword) {
 
         String query = "SELECT songs.*, albums.name AS album_name " +
                 "FROM songs " +
